@@ -160,6 +160,7 @@ Each AI provider has specific setup instructions for MCP servers. Please consult
 - **OpenAI**: [MCP integration guide](https://platform.openai.com/docs/guides/tools-remote-mcp)
 - **Claude.ai**: Go to [settings](https://claude.ai/settings/profile) > Integrations > + Add integration, then use `https://mcp.intercom.com/mcp`
 - **Cursor**: [MCP configuration guide](https://docs.cursor.com/context/model-context-protocol)
+- **GitHub Copilot CLI**: [MCP configuration guide](https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli)
 - **Windsurf**: [MCP setup instructions](https://docs.windsurf.com/windsurf/cascade/mcp)
 - **VS Code**: [MCP integration docs](https://code.visualstudio.com/docs/copilot/chat/mcp-servers)
 
